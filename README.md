@@ -58,6 +58,7 @@ Better understand the general overview of the schematics of an application.
 Visually express any specific needs of a system and disseminate that information throughout the business.
 
 Create detailed charts that…
+<img width="636" height="501" alt="library class" src="https://github.com/user-attachments/assets/c1e5172a-eb47-49ef-a795-e88218c3e9a9" />
 
 
 
@@ -99,6 +100,7 @@ Demonstrate the logic of an algorithm.
 
 Describe the steps performed in a UML use case.
 
+<img width="662" height="527" alt="library activity" src="https://github.com/user-attachments/assets/c60ea960-dcbb-41c5-bc0c-7485ba0799f1" />
 
 
 
