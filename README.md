@@ -1,7 +1,7 @@
 # Library-Management-System
-# Reg No:
-# Name:
-# Date:
+# Reg No: 212225240099
+# Name:NEERAJA MADASAMY
+# Date: 20/11/2026
 
 
 # AIM:
@@ -39,6 +39,7 @@ Specifying the context and requirements of a system
 → Modeling the basic flow of events in a sina use case.
 
 
+<img width="695" height="582" alt="library use case" src="https://github.com/user-attachments/assets/81e3c962-4d4b-4a42-9712-847a7e231085" />
 
 
 
@@ -66,6 +67,7 @@ A communication diagram offers the same information as a sequence diagram, but w
 
 Communication diagrams offer benefits similar to sequence diagrams, but they will offer a better understanding of how components communicate and interact with each other rather than solely emphasizing the sequence of events. They can be a useful reference for businesses, organizations, and engineers who need to visualize and understand the physical communications within a program. Try drawing a sequence diagram to:
 
+<img width="1880" height="1012" alt="library communication" src="https://github.com/user-attachments/assets/44d4f06d-2527-4a65-8bfb-71fba4c0cfce" />
 
 
 
@@ -78,6 +80,7 @@ organization of the layered architecture within any UML classifier, such as a so
 A well-designed package diagram provides numerous benefits to those looking to create a visualization of their UML system or project.
 
 
+<img width="1022" height="808" alt="library package" src="https://github.com/user-attachments/assets/fea7e931-ec2a-4ab2-8743-861bf6545619" />
 
 
 
@@ -117,6 +120,7 @@ Model the logic of a sophisticated procedure, function, or operation. See how ob
 
 Plan and understand the detailed functionality of an existing or future scenario.
 
+<img width="1002" height="810" alt="library sequence" src="https://github.com/user-attachments/assets/19badef7-519d-410f-a780-9910504608ed" />
 
 
 
