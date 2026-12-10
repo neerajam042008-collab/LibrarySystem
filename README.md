@@ -100,7 +100,8 @@ Demonstrate the logic of an algorithm.
 
 Describe the steps performed in a UML use case.
 
-<img width="662" height="527" alt="library activity" src="https://github.com/user-attachments/assets/c60ea960-dcbb-41c5-bc0c-7485ba0799f1" />
+<img width="1250" height="672" alt="image" src="https://github.com/user-attachments/assets/cf5bc8d0-45e5-4643-9026-b912d78cd70e" />
+
 
 
 
